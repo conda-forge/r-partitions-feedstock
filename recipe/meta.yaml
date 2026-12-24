@@ -3,7 +3,7 @@
 
 package:
   name: r-partitions
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1a2dcded62592508932138d5233b6acd21fdde128dd55c907e07464a42ad1c21
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
